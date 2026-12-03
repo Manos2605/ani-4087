@@ -1,0 +1,7 @@
+1 post_traitement 1140
+2 ombres 410
+3 textures 230
+4 brouillard 30
+5 instanciation -1220
+TOTAL 590
+RESTE 5530
