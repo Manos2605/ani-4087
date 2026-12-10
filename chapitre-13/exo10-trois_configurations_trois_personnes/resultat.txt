@@ -1,0 +1,12 @@
+awa continu melange sauts
+bello sauts melange continu
+chen sauts melange continu
+IDENTIQUES NON
+MOYENNE continu 50
+MOYENNE sauts 73
+MOYENNE melange 63
+PASSAGE 1 83
+PASSAGE 2 63
+PASSAGE 3 40
+PREMIER_PARTOUT AUCUNE
+SECOND_PARTOUT melange

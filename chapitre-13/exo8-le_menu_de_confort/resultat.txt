@@ -1,0 +1,9 @@
+deplacement continu CHOISI
+rotation crans CHOISI
+angle 45 CHOISI
+vignettage modere DEFAUT
+vitesse 2500 DEFAUT
+acceleration aucune FIXE
+vertical jamais FIXE
+REFUSES vignettage vitesse
+INCONNUES langue
